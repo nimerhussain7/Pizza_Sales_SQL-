@@ -1,2 +1,2 @@
-# Pizza_Sales_SQL-
+# Pizza_Sales_SQL
 SQL Data Aanalysis Project
